@@ -1,0 +1,4 @@
+.env
+redis_commands.md
+redis.md
+__pycache__
